@@ -1,0 +1,1591 @@
+<!doctype html>
+<html lang="en" >
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <link rel="icon" sizes="144x144" type="image/png" href="/touch-icon-144.png">
+  <link rel="apple-touch-icon" sizes="57x57" href="/touch-icon.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/touch-icon.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/touch-icon-144.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/touch-icon-144.png">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="Lobsters">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="always">
+  <meta name="theme-color" content="#AC130D">
+  <meta name="story-flags" content="{&quot;O&quot;:&quot;Off-topic&quot;,&quot;A&quot;:&quot;Already Posted&quot;,&quot;B&quot;:&quot;Broken Link&quot;,&quot;S&quot;:&quot;Spam&quot;,&quot;&quot;:&quot;Cancel&quot;}">
+  <meta name="comment-flags" content="{&quot;O&quot;:&quot;Off-topic&quot;,&quot;M&quot;:&quot;Me-too&quot;,&quot;T&quot;:&quot;Troll&quot;,&quot;U&quot;:&quot;Unkind&quot;,&quot;S&quot;:&quot;Spam&quot;,&quot;&quot;:&quot;Cancel&quot;}">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Lobsters">
+    <meta property="og:image" content="https://lobste.rs/touch-icon-144.png">
+    <meta property="og:description" content="A computing-focused community centered around link aggregation and discussion.">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <title>Lobsters</title>
+
+    <link rel="stylesheet" href="/application.css">
+    <link rel="stylesheet" href="/system-system.css">
+    <script src="/application.js" type="module"></script>
+
+  <meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="ED-lafBLCiWAN7u1NWpxfBal4qt8p1Tz6Qqgn8finvZRgBniODREKwQwV6rQ0qhXUuPKhjCY7BuyDKwVOgIx3w">
+    <link rel="alternate" type="application/rss+xml"
+      title="RSS 2.0" href="https://lobste.rs/rss">
+    <link rel="alternate" type="application/rss+xml"
+      title="Comments - RSS 2.0"
+      href="https://lobste.rs/comments.rss">
+  <meta name="robots" content="noai, noimageai">
+    <script type="speculationrules" nonce="tHSH/lwNR5ahnaVwiT1B7A==">
+      {
+        "prefetch": [
+          {
+            "where": {
+              "href_matches": "/*"
+            },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
+</head>
+<body data-username=''>
+  <header id="header">
+    <div id="header-top">
+      <h1 id="logo" class="">
+        <svg aria-hidden="true"><rect width="100%" height="100%" fill="#ac130d"/></svg>
+        <a href="/" title="Lobsters (Current traffic: 0%)">
+          <b class="sr-only" aria-hidden="true">Lobsters</b>
+        </a>
+      </h1>
+
+      <nav aria-label="Menu">
+        <ul>
+          <li><a href="/active">Active</a></li>
+          <li><a href="/recent">Recent</a></li>
+          <li><a href="/comments">Comments</a></li>
+
+
+          <li><a href="/search">Search</a></li>
+
+
+            <li class="push-right"><a href="/login">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+
+
+  </header>
+
+  <main id="inside">
+
+
+    
+
+<ol class="stories list ">
+  
+
+<li id="story_y8xygr" data-shortid="y8xygr"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">77</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/" rel="ugc noreferrer">Agents Don’t Hallucinate</a>
+    </h2>
+      <a
+        aria-label="Description text for: Agents Don’t Hallucinate"
+        class="description_present"
+        title="I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful."
+        href="/s/y8xygr/agents_don_t_hallucinate">&#x2636;</a>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag ai" class="tag tag_ai" title="Developing artificial intelligence, machine learning, LLMs." href="/t/ai">ai</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/lucumr.pocoo.org">lucumr.pocoo.org</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~mitsuhiko"><img srcset="/avatars/mitsuhiko-16.png 1x, /avatars/mitsuhiko-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/mitsuhiko-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~mitsuhiko">mitsuhiko</a> 
+
+      <time title="2027-01-01 09:22:21" datetime="2027-01-01 09:22:21" data-at-unix="1798816941">2027-01-01 09:22:21</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Flucumr.pocoo.org%2F2027%2F1%2F1%2Fagents-dont-hallucinate%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Flucumr.pocoo.org%2F2027%2F1%2F1%2Fagents-dont-hallucinate%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/y8xygr/agents_don_t_hallucinate">
+              48 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/y8xygr/agents_don_t_hallucinate" class="mobile_comments ">
+  <span>48</span>
+</a>
+</li>
+
+
+<li id="story_uhjlwk" data-shortid="uhjlwk"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">11</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/" rel="ugc noreferrer">Doing more with less in the age of AI</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag ai" class="tag tag_ai" title="Developing artificial intelligence, machine learning, LLMs." href="/t/ai">ai</a></li>
+    <li><a aria-label="Tag programming" class="tag tag_programming" title="Use when every tag or no specific tag applies" href="/t/programming">programming</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/paulox.net">paulox.net</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~pauloxnet"><img srcset="/avatars/pauloxnet-16.png 1x, /avatars/pauloxnet-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/pauloxnet-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~pauloxnet">pauloxnet</a> 
+
+      <time title="2027-01-01 12:20:05" datetime="2027-01-01 12:20:05" data-at-unix="1798827605">2027-01-01 12:20:05</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fwww.paulox.net%2F2027%2F01%2F01%2Fdoing-more-with-less-in-the-age-of-ai%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fwww.paulox.net%2F2027%2F01%2F01%2Fdoing-more-with-less-in-the-age-of-ai%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/uhjlwk/doing_more_with_less_age_ai">
+              4 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/uhjlwk/doing_more_with_less_age_ai" class="mobile_comments ">
+  <span>4</span>
+</a>
+</li>
+
+
+<li id="story_plbpv3" data-shortid="plbpv3"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">18</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="/s/plbpv3/meta_add_neutral_i_disagree_flag" rel="ugc noreferrer">meta: Add a neutral &quot;I disagree&quot; flag</a>
+    </h2>
+      <a
+        aria-label="Description text for: meta: Add a neutral &quot;I disagree&quot; flag"
+        class="description_present"
+        title="I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of making discourse surface the ideas that are interesting event when you don&#39;t agree with their premise or conclusions. Flags are tending to be used for this in ways that are more about punishing / shunning the comment / user.
+
+I wonder if an I Disagree flag, which is inherently n..."
+        href="/s/plbpv3/meta_add_neutral_i_disagree_flag">&#x2636;</a>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag meta" class="tag tag_meta" title="Lobsters-related bikeshedding - report bugs at https://github.com/lobsters/lobsters" href="/t/meta">meta</a></li>
+</ul>
+
+
+      
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~joshka"><img srcset="/avatars/joshka-16.png 1x, /avatars/joshka-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/joshka-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~joshka">joshka</a> 
+
+      <time title="2027-01-01 21:37:00" datetime="2027-01-01 21:37:00" data-at-unix="1798861020">2027-01-01 21:37:00</time>
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/plbpv3/meta_add_neutral_i_disagree_flag">
+              16 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/plbpv3/meta_add_neutral_i_disagree_flag" class="mobile_comments ">
+  <span>16</span>
+</a>
+</li>
+
+
+<li id="story_ejjfrn" data-shortid="ejjfrn"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">100</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/" rel="ugc noreferrer">The Mac I Want is Linux</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag linux" class="tag tag_linux" title="Linux" href="/t/linux">linux</a></li>
+    <li><a aria-label="Tag mac" class="tag tag_mac" title="Apple macOS" href="/t/mac">mac</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/ignorethecode.net">ignorethecode.net</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~wezm"><img srcset="/avatars/wezm-16.png 1x, /avatars/wezm-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/wezm-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~wezm">wezm</a> 
+
+      <time title="2026-12-31 16:35:04" datetime="2026-12-31 16:35:04" data-at-unix="1798756504">2026-12-31 16:35:04</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fignorethecode.net%2Fblog%2F2026%2F12%2F30%2Fthe_mac_i_want_is_linux%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fignorethecode.net%2Fblog%2F2026%2F12%2F30%2Fthe_mac_i_want_is_linux%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/ejjfrn/mac_i_want_is_linux">
+              44 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/ejjfrn/mac_i_want_is_linux" class="mobile_comments ">
+  <span>44</span>
+</a>
+</li>
+
+
+<li id="story_srglcb" data-shortid="srglcb"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">6</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://bal-e.org/speed/krabby/2027/a-busy-three-months/" rel="ugc noreferrer">a busy three months</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag rust" class="tag tag_rust" title="Rust programming" href="/t/rust">rust</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/bal-e.org">bal-e.org</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~fanf"><img srcset="/avatars/fanf-16.png 1x, /avatars/fanf-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/fanf-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~fanf">fanf</a> 
+
+      <time title="2027-01-02 00:25:11" datetime="2027-01-02 00:25:11" data-at-unix="1798871111">2027-01-02 00:25:11</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fbal-e.org%2Fspeed%2Fkrabby%2F2027%2Fa-busy-three-months%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fbal-e.org%2Fspeed%2Fkrabby%2F2027%2Fa-busy-three-months%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/srglcb/busy_three_months">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/srglcb/busy_three_months" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_q122zg" data-shortid="q122zg"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">8</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://dl.acm.org/doi/10.1145/1283920.1283921" rel="ugc noreferrer">The synthesis of algorithmic systems (1966)</a>
+    </h2>
+      <a
+        aria-label="Description text for: The synthesis of algorithmic systems (1966)"
+        class="description_present"
+        title="The very first Turing Award lecture. (ACM open access)"
+        href="/s/q122zg/synthesis_algorithmic_systems_1966">&#x2636;</a>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag historical" class="tag tag_historical" title="History and retrospectives (not for things that happen to be old)" href="/t/historical">historical</a></li>
+    <li><a aria-label="Tag plt" class="tag tag_plt" title="Programming language theory, types, design" href="/t/plt">plt</a></li>
+    <li><a aria-label="Tag programming" class="tag tag_programming" title="Use when every tag or no specific tag applies" href="/t/programming">programming</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/dl.acm.org">dl.acm.org</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~ontouchstart"><img srcset="/avatars/ontouchstart-16.png 1x, /avatars/ontouchstart-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/ontouchstart-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card new_user" aria-label="ontouchstart - New user" href="/~ontouchstart">ontouchstart</a> 
+
+      <time title="2027-01-01 18:23:53" datetime="2027-01-01 18:23:53" data-at-unix="1798849433">2027-01-01 18:23:53</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fdl.acm.org%2Fdoi%2F10.1145%2F1283920.1283921">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fdl.acm.org%2Fdoi%2F10.1145%2F1283920.1283921">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/q122zg/synthesis_algorithmic_systems_1966">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/q122zg/synthesis_algorithmic_systems_1966" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_gmvfn9" data-shortid="gmvfn9"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">21</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790" rel="ugc noreferrer">Qubes virtio-gpu Technical Preview</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag linux" class="tag tag_linux" title="Linux" href="/t/linux">linux</a></li>
+    <li><a aria-label="Tag osdev" class="tag tag_osdev" title="Operating system design and development when no specific OS tag exists" href="/t/osdev">osdev</a></li>
+    <li><a aria-label="Tag virtualization" class="tag tag_virtualization" title="Virtualization" href="/t/virtualization">virtualization</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/forum.qubes-os.org">forum.qubes-os.org</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~nullenvk"><img srcset="/avatars/nullenvk-16.png 1x, /avatars/nullenvk-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/nullenvk-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~nullenvk">nullenvk</a> 
+
+      <time title="2027-01-01 09:49:15" datetime="2027-01-01 09:49:15" data-at-unix="1798818555">2027-01-01 09:49:15</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fforum.qubes-os.org%2Ft%2Fqubes-virtio-gpu-technical-preview%2F44790">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fforum.qubes-os.org%2Ft%2Fqubes-virtio-gpu-technical-preview%2F44790">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/gmvfn9/qubes_virtio_gpu_technical_preview">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/gmvfn9/qubes_virtio_gpu_technical_preview" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_kujhxj" data-shortid="kujhxj"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">3</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://sr.ht/~sircmpwn/thunderbolt/" rel="ugc noreferrer">Thunderbolt: a runtime for the Bolt scripting language</a>
+    </h2>
+      <a
+        aria-label="Description text for: Thunderbolt: a runtime for the Bolt scripting language"
+        class="description_present"
+        title="You can find the actual announcement post with some web searching: it’s genuinely a cool mashup/remixing in the scripting space. Sadly, the pro-VC mods got “tired” of the proletarian dissent and banned the creator’s domain:
+
+&gt; Url is from banned origin drewdevault.com: I&#39;m tired of merging hot takes, or cleaning up after the results of his trolling and sourcehut promotion.
+
+Quite a telling double-standard for that logic to not be equally fairly applied to lucumr.pocoo.org, simonwillison.n..."
+        href="/s/kujhxj/thunderbolt_runtime_for_bolt_scripting">&#x2636;</a>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag plt" class="tag tag_plt" title="Programming language theory, types, design" href="/t/plt">plt</a></li>
+    <li><a aria-label="Tag release" class="tag tag_release" title="Software releases and announcements" href="/t/release">release</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/sr.ht">sr.ht</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~dirk"><img srcset="/avatars/dirk-16.png 1x, /avatars/dirk-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/dirk-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~dirk">dirk</a> 
+
+      <time title="2027-01-02 01:54:58" datetime="2027-01-02 01:54:58" data-at-unix="1798876498">2027-01-02 01:54:58</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fsr.ht%2F~sircmpwn%2Fthunderbolt%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fsr.ht%2F~sircmpwn%2Fthunderbolt%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/kujhxj/thunderbolt_runtime_for_bolt_scripting">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/kujhxj/thunderbolt_runtime_for_bolt_scripting" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_m0faiw" data-shortid="m0faiw"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">19</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://vitez.me/functor-applicative-monad" rel="ugc noreferrer">Functor, Applicative, Monad</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag haskell" class="tag tag_haskell" title="Haskell programming" href="/t/haskell">haskell</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/vitez.me">vitez.me</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~abhin4v"><img srcset="/avatars/abhin4v-16.png 1x, /avatars/abhin4v-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/abhin4v-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~abhin4v">abhin4v</a> 
+
+      <time title="2027-01-01 08:13:39" datetime="2027-01-01 08:13:39" data-at-unix="1798812819">2027-01-01 08:13:39</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fvitez.me%2Ffunctor-applicative-monad">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fvitez.me%2Ffunctor-applicative-monad">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/m0faiw/functor_applicative_monad">
+              1 comment
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/m0faiw/functor_applicative_monad" class="mobile_comments ">
+  <span>1</span>
+</a>
+</li>
+
+
+<li id="story_zremyf" data-shortid="zremyf"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">15</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="/s/zremyf/what_are_you_doing_this_weekend" rel="ugc noreferrer">What are you doing this weekend?</a>
+    </h2>
+      <a
+        aria-label="Description text for: What are you doing this weekend?"
+        class="description_present"
+        title="Feel free to tell what you plan on doing this weekend and even ask for help or feedback.
+
+Please keep in mind it’s more than OK to do nothing at all too!"
+        href="/s/zremyf/what_are_you_doing_this_weekend">&#x2636;</a>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag ask" class="tag tag_ask tag_is_media" title="Ask Lobsters" href="/t/ask">ask</a></li>
+    <li><a aria-label="Tag programming" class="tag tag_programming" title="Use when every tag or no specific tag applies" href="/t/programming">programming</a></li>
+</ul>
+
+
+      
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~caius"><img srcset="/avatars/caius-16.png 1x, /avatars/caius-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/caius-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~caius">caius</a> 
+
+      <time title="2027-01-01 05:16:13" datetime="2027-01-01 05:16:13" data-at-unix="1798802173">2027-01-01 05:16:13</time>
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/zremyf/what_are_you_doing_this_weekend">
+              21 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/zremyf/what_are_you_doing_this_weekend" class="mobile_comments ">
+  <span>21</span>
+</a>
+</li>
+
+
+<li id="story_zautck" data-shortid="zautck"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">9</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://explainextended.com/2025/12/31/happy-new-year-17/" rel="ugc noreferrer">Lisp interpreter in SQL</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag databases" class="tag tag_databases" title="Databases (SQL, NoSQL)" href="/t/databases">databases</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/explainextended.com">explainextended.com</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~squadette"><img srcset="/avatars/squadette-16.png 1x, /avatars/squadette-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/squadette-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~squadette">squadette</a> 
+
+      <time title="2027-01-01 12:54:41" datetime="2027-01-01 12:54:41" data-at-unix="1798829681">2027-01-01 12:54:41</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fexplainextended.com%2F2025%2F12%2F31%2Fhappy-new-year-17%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fexplainextended.com%2F2025%2F12%2F31%2Fhappy-new-year-17%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/zautck/lisp_interpreter_sql">
+              3 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/zautck/lisp_interpreter_sql" class="mobile_comments ">
+  <span>3</span>
+</a>
+</li>
+
+
+<li id="story_qnnvqr" data-shortid="qnnvqr"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">6</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/" rel="ugc noreferrer">A Lean introduction to dependent types</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag plt" class="tag tag_plt" title="Programming language theory, types, design" href="/t/plt">plt</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/eli.thegreenplace.net">eli.thegreenplace.net</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~aphaelion"><img srcset="/avatars/aphaelion-16.png 1x, /avatars/aphaelion-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/aphaelion-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~aphaelion">aphaelion</a> 
+
+      <time title="2027-01-01 15:08:58" datetime="2027-01-01 15:08:58" data-at-unix="1798837738">2027-01-01 15:08:58</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Feli.thegreenplace.net%2F2026%2Fa-lean-introduction-to-dependent-types%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Feli.thegreenplace.net%2F2026%2Fa-lean-introduction-to-dependent-types%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/qnnvqr/lean_introduction_dependent_types">
+              1 comment
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/qnnvqr/lean_introduction_dependent_types" class="mobile_comments ">
+  <span>1</span>
+</a>
+</li>
+
+
+<li id="story_l2ci2i" data-shortid="l2ci2i"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">1</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://www.vidarholen.net/contents/blog/vga-latches/" rel="ugc ">How and why Windows 3.1 used VGA latches to draw window outlines</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag retrocomputing" class="tag tag_retrocomputing" title="Reproductions, emulators, and other revivals of historic technologies" href="/t/retrocomputing">retrocomputing</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/vidarholen.net">vidarholen.net</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~nortti"><img srcset="/avatars/nortti-16.png 1x, /avatars/nortti-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/nortti-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~nortti">nortti</a> 
+
+      <time title="2027-01-02 04:07:28" datetime="2027-01-02 04:07:28" data-at-unix="1798884448">2027-01-02 04:07:28</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fwww.vidarholen.net%2Fcontents%2Fblog%2Fvga-latches%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fwww.vidarholen.net%2Fcontents%2Fblog%2Fvga-latches%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/l2ci2i/how_why_windows_3_1_used_vga_latches_draw">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/l2ci2i/how_why_windows_3_1_used_vga_latches_draw" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_xgv2np" data-shortid="xgv2np"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">56</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://roblillack.net/write-html-email" rel="ugc noreferrer">I send HTML email, and you probably should, too</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag a11y" class="tag tag_a11y" title="accessibility, assistive technology, standards" href="/t/a11y">a11y</a></li>
+    <li><a aria-label="Tag email" class="tag tag_email" title="e-mail" href="/t/email">email</a></li>
+    <li><a aria-label="Tag unix" class="tag tag_unix" title="*nix" href="/t/unix">unix</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/roblillack.net">roblillack.net</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~da_rob"><img srcset="/avatars/da_rob-16.png 1x, /avatars/da_rob-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/da_rob-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~da_rob">da_rob</a> 
+
+      <time title="2026-12-31 07:38:29" datetime="2026-12-31 07:38:29" data-at-unix="1798724309">2026-12-31 07:38:29</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Froblillack.net%2Fwrite-html-email">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Froblillack.net%2Fwrite-html-email">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/xgv2np/i_send_html_email_you_probably_should_too">
+              54 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/xgv2np/i_send_html_email_you_probably_should_too" class="mobile_comments ">
+  <span>54</span>
+</a>
+</li>
+
+
+<li id="story_jyylr5" data-shortid="jyylr5"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">1</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://alex-j-lowry.github.io/savia84l.html" rel="ugc ">Savia 84LP homebrew Z80 trainer</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag hardware" class="tag tag_hardware" title="Hardware" href="/t/hardware">hardware</a></li>
+    <li><a aria-label="Tag retrocomputing" class="tag tag_retrocomputing" title="Reproductions, emulators, and other revivals of historic technologies" href="/t/retrocomputing">retrocomputing</a></li>
+</ul>
+
+
+      <a class="domain" href="/origins/github.com%2Falex-j-lowry">github.com/alex-j-lowry</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~classichasclass"><img srcset="/avatars/classichasclass-16.png 1x, /avatars/classichasclass-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/classichasclass-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~classichasclass">classichasclass</a> 
+
+      <time title="2027-01-02 03:26:46" datetime="2027-01-02 03:26:46" data-at-unix="1798882006">2027-01-02 03:26:46</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Falex-j-lowry.github.io%2Fsavia84l.html">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Falex-j-lowry.github.io%2Fsavia84l.html">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/jyylr5/savia_84lp_homebrew_z80_trainer">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/jyylr5/savia_84lp_homebrew_z80_trainer" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_qudndk" data-shortid="qudndk"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">58</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://just-use-rsa-4096-and-stop-caring.com/" rel="ugc noreferrer">Sysadmins: Just use RSA-4096 and stop caring</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag cryptography" class="tag tag_cryptography" title="Cryptography" href="/t/cryptography">cryptography</a></li>
+    <li><a aria-label="Tag security" class="tag tag_security" title="Netsec, appsec, and infosec" href="/t/security">security</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/just-use-rsa-4096-and-stop-caring.com">just-use-rsa-4096-and-stop-caring.com</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~FedericoSchonborn"><img srcset="/avatars/FedericoSchonborn-16.png 1x, /avatars/FedericoSchonborn-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/FedericoSchonborn-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~FedericoSchonborn">FedericoSchonborn</a> 
+
+      <time title="2026-12-31 10:04:45" datetime="2026-12-31 10:04:45" data-at-unix="1798733085">2026-12-31 10:04:45</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fjust-use-rsa-4096-and-stop-caring.com%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fjust-use-rsa-4096-and-stop-caring.com%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring">
+              33 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring" class="mobile_comments ">
+  <span>33</span>
+</a>
+</li>
+
+
+<li id="story_3lymhc" data-shortid="3lymhc"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">40</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://mstdn.ca/@jmcneill/117878391142282560" rel="ugc noreferrer">NetBSD with hardware 3d acceleration is working on the Wii U</a>
+    </h2>
+      <a
+        aria-label="Description text for: NetBSD with hardware 3d acceleration is working on the Wii U"
+        class="description_present"
+        title="Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress.  Here he demo&#39;s hardware 3d acceleration and the ability to play ioquake3."
+        href="/s/3lymhc/netbsd_with_hardware_3d_acceleration_is">&#x2636;</a>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag graphics" class="tag tag_graphics" title="Graphics programming" href="/t/graphics">graphics</a></li>
+    <li><a aria-label="Tag netbsd" class="tag tag_netbsd" title="NetBSD" href="/t/netbsd">netbsd</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/mstdn.ca">mstdn.ca</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~nomadlogic"><img srcset="/avatars/nomadlogic-16.png 1x, /avatars/nomadlogic-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/nomadlogic-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~nomadlogic">nomadlogic</a> 
+
+      <time title="2026-12-31 10:48:41" datetime="2026-12-31 10:48:41" data-at-unix="1798735721">2026-12-31 10:48:41</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fmstdn.ca%2F%40jmcneill%2F117878391142282560">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fmstdn.ca%2F%40jmcneill%2F117878391142282560">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/3lymhc/netbsd_with_hardware_3d_acceleration_is">
+              4 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/3lymhc/netbsd_with_hardware_3d_acceleration_is" class="mobile_comments ">
+  <span>4</span>
+</a>
+</li>
+
+
+<li id="story_wptag8" data-shortid="wptag8"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">28</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/" rel="ugc noreferrer">How software development lost its way, and how we can continue to make serious software</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag culture" class="tag tag_culture" title="Technical communities and culture" href="/t/culture">culture</a></li>
+    <li><a aria-label="Tag programming" class="tag tag_programming" title="Use when every tag or no specific tag applies" href="/t/programming">programming</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/berthub.eu">berthub.eu</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~radex"><img srcset="/avatars/radex-16.png 1x, /avatars/radex-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/radex-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~radex">radex</a> 
+
+      <time title="2027-01-01 02:33:43" datetime="2027-01-01 02:33:43" data-at-unix="1798792423">2027-01-01 02:33:43</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fberthub.eu%2Farticles%2Fposts%2Fhow-software-development-lost-its-way-but-we-should-continue-with-serious-software%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fberthub.eu%2Farticles%2Fposts%2Fhow-software-development-lost-its-way-but-we-should-continue-with-serious-software%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/wptag8/how_software_development_lost_its_way_how">
+              30 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/wptag8/how_software_development_lost_its_way_how" class="mobile_comments ">
+  <span>30</span>
+</a>
+</li>
+
+
+<li id="story_yvvcny" data-shortid="yvvcny"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">34</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/" rel="ugc noreferrer">Cookies refreshed: RFC 10025</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag networking" class="tag tag_networking" title="Networking" href="/t/networking">networking</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/daniel.haxx.se">daniel.haxx.se</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~ndr"><img srcset="/avatars/ndr-16.png 1x, /avatars/ndr-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/ndr-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~ndr">ndr</a> 
+
+      <time title="2026-12-31 18:34:36" datetime="2026-12-31 18:34:36" data-at-unix="1798763676">2026-12-31 18:34:36</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fdaniel.haxx.se%2Fblog%2F2027%2F01%2F01%2Fcookies-refreshed-rfc-10025%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fdaniel.haxx.se%2Fblog%2F2027%2F01%2F01%2Fcookies-refreshed-rfc-10025%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/yvvcny/cookies_refreshed_rfc_10025">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/yvvcny/cookies_refreshed_rfc_10025" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_z0phqc" data-shortid="z0phqc"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">15</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://zyghost.com/articles/expert-witness.html" rel="ugc noreferrer">The Contract Is the DRM, or, That One Time I Was an Expert Witness</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag compilers" class="tag tag_compilers" title="Compiler design" href="/t/compilers">compilers</a></li>
+    <li><a aria-label="Tag javascript" class="tag tag_javascript" title="Javascript programming" href="/t/javascript">javascript</a></li>
+    <li><a aria-label="Tag law" class="tag tag_law" title="Law, patents, and licensing" href="/t/law">law</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/zyghost.com">zyghost.com</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~schell"><img srcset="/avatars/schell-16.png 1x, /avatars/schell-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/schell-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~schell">schell</a> 
+
+      <time title="2026-12-31 14:13:39" datetime="2026-12-31 14:13:39" data-at-unix="1798748019">2026-12-31 14:13:39</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fzyghost.com%2Farticles%2Fexpert-witness.html">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fzyghost.com%2Farticles%2Fexpert-witness.html">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/z0phqc/contract_is_drm_one_time_i_was_expert">
+              7 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/z0phqc/contract_is_drm_one_time_i_was_expert" class="mobile_comments ">
+  <span>7</span>
+</a>
+</li>
+
+
+<li id="story_wmwpyr" data-shortid="wmwpyr"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">32</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" rel="ugc noreferrer">ChatGPT Desktop uploads local code with training and analytics off</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag security" class="tag tag_security" title="Netsec, appsec, and infosec" href="/t/security">security</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/mooth.ai">mooth.ai</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~dhruvp"><img srcset="/avatars/dhruvp-16.png 1x, /avatars/dhruvp-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/dhruvp-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~dhruvp">dhruvp</a> 
+
+      <time title="2026-12-31 10:52:31" datetime="2026-12-31 10:52:31" data-at-unix="1798735951">2026-12-31 10:52:31</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fmooth.ai%2Fblog%2Fchatgpt-desktop-privacy-switch-bypass">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fmooth.ai%2Fblog%2Fchatgpt-desktop-privacy-switch-bypass">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/wmwpyr/chatgpt_desktop_uploads_local_code_with">
+              13 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/wmwpyr/chatgpt_desktop_uploads_local_code_with" class="mobile_comments ">
+  <span>13</span>
+</a>
+</li>
+
+
+<li id="story_yapdmp" data-shortid="yapdmp"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">53</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://bernsteinbear.com/blog/tiny-proof/" rel="ugc noreferrer">Building a tiny proof checker</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag formalmethods" class="tag tag_formalmethods" title="Formal methods" href="/t/formalmethods">formalmethods</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/bernsteinbear.com">bernsteinbear.com</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~eatonphil"><img srcset="/avatars/eatonphil-16.png 1x, /avatars/eatonphil-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/eatonphil-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~eatonphil">eatonphil</a> 
+
+      <time title="2026-12-31 11:51:55" datetime="2026-12-31 11:51:55" data-at-unix="1798739515">2026-12-31 11:51:55</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fbernsteinbear.com%2Fblog%2Ftiny-proof%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fbernsteinbear.com%2Fblog%2Ftiny-proof%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/yapdmp/building_tiny_proof_checker">
+              3 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/yapdmp/building_tiny_proof_checker" class="mobile_comments ">
+  <span>3</span>
+</a>
+</li>
+
+
+<li id="story_kffs8c" data-shortid="kffs8c"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">2</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/" rel="ugc noreferrer">pg_statement_rollback v1.7 has been released</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag databases" class="tag tag_databases" title="Databases (SQL, NoSQL)" href="/t/databases">databases</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/postgresql.org">postgresql.org</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~ndr"><img srcset="/avatars/ndr-16.png 1x, /avatars/ndr-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/ndr-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~ndr">ndr</a> 
+
+      <time title="2027-01-01 14:22:54" datetime="2027-01-01 14:22:54" data-at-unix="1798834974">2027-01-01 14:22:54</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fwww.postgresql.org%2Fabout%2Fnews%2Fpg_statement_rollback-v17-has-been-released-3509%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fwww.postgresql.org%2Fabout%2Fnews%2Fpg_statement_rollback-v17-has-been-released-3509%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/kffs8c/pg_statement_rollback_v1_7_has_been">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/kffs8c/pg_statement_rollback_v1_7_has_been" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+
+<li id="story_eh6zyr" data-shortid="eh6zyr"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">17</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://sajidanwar.com/blog/2026/contributing-to-firefox/" rel="ugc noreferrer">Contributing to Firefox in 2026</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag browsers" class="tag tag_browsers" title="Web browsers" href="/t/browsers">browsers</a></li>
+    <li><a aria-label="Tag css" class="tag tag_css" title="Cascading Style Sheets" href="/t/css">css</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/sajidanwar.com">sajidanwar.com</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~freddyb"><img srcset="/avatars/freddyb-16.png 1x, /avatars/freddyb-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/freddyb-16.png" width="16" height="16"></a>
+        <span> via </span>
+      <a class="u-author h-card" href="/~freddyb">freddyb</a> 
+
+      <time title="2026-12-31 15:55:45" datetime="2026-12-31 15:55:45" data-at-unix="1798754145">2026-12-31 15:55:45</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fsajidanwar.com%2Fblog%2F2026%2Fcontributing-to-firefox%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fsajidanwar.com%2Fblog%2F2026%2Fcontributing-to-firefox%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/eh6zyr/contributing_firefox_2026">
+              2 comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/eh6zyr/contributing_firefox_2026" class="mobile_comments ">
+  <span>2</span>
+</a>
+</li>
+
+
+<li id="story_hfeqfj" data-shortid="hfeqfj"
+class="story 
+
+
+
+
+">
+<div class="story_liner h-entry">
+  <div class="voters">
+    <a class="upvoter" href="/login">3</a>
+  </div>
+  <div class="details">
+    <h2 class="link h-cite u-repost-of">
+        <a class="u-url" href="https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/" rel="ugc noreferrer">Solving Advent of Code “Amplification Circuit” in Co</a>
+    </h2>
+      
+<ul class="tags" aria-label="Tags">
+    <li><a aria-label="Tag programming" class="tag tag_programming" title="Use when every tag or no specific tag applies" href="/t/programming">programming</a></li>
+</ul>
+
+
+      <a class="domain" href="/domains/abhinavsarkar.net">abhinavsarkar.net</a>
+
+
+    <div class="byline">
+      <a tabindex="-1" aria-hidden="true" href="/~abhin4v"><img srcset="/avatars/abhin4v-16.png 1x, /avatars/abhin4v-32.png 2x" class="avatar" alt="" loading="lazy" decoding="async" src="/avatars/abhin4v-16.png" width="16" height="16"></a>
+        <span> authored by </span>
+      <a class="u-author h-card user_is_author" href="/~abhin4v">abhin4v</a> 
+
+      <time title="2027-01-01 05:47:46" datetime="2027-01-01 05:47:46" data-at-unix="1798804066">2027-01-01 05:47:46</time>
+
+        <span aria-hidden="true"> | </span>
+        
+<details class="caches" name="caches">
+  <summary>caches</summary>
+  <ul>
+    <li><a href="https://web.archive.org/web/3/https%3A%2F%2Fabhinavsarkar.net%2Fposts%2Fsolving-aoc19-amp-circuit%2F">Archive.org</a></li>
+    <li><a href="https://ghostarchive.org/search?term=https%3A%2F%2Fabhinavsarkar.net%2Fposts%2Fsolving-aoc19-amp-circuit%2F">Ghostarchive</a></li>
+  </ul>
+</details>
+
+
+
+        <span class="comments_label">
+          <span aria-hidden="true"> | </span>
+          <a href="/s/hfeqfj/solving_advent_code_amplification">
+              no comments
+          </a>
+        </span>
+    </div>
+  </div>
+</div>
+<a href="/s/hfeqfj/solving_advent_code_amplification" class="mobile_comments zero">
+  <span>0</span>
+</a>
+</li>
+
+</ol>
+
+
+
+<nav class="morelink">
+
+    <a rel="next" href="/page/2">Page 2</a>
+</nav>
+
+  </main>
+
+  <footer>
+    <span id="office-hours-live">
+    </span>
+
+    <nav>
+      <a href="/about">About</a>
+      <a href="/tags">Tags</a>
+      <a href="/filters">Filter</a>
+      <a href="/moderations">Moderation Log</a>
+    </nav>
+  </footer>
+
+  <span id="iab-pcm-sdk"></span><span id="iab-autofill-sdk"></span>
+</body>
+</html>
